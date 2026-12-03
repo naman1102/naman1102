@@ -7,7 +7,6 @@
 </p>
 
 <p align="center">
-  <a href="https://namanmehta.me"><img src="https://img.shields.io/badge/Portfolio-namanmehta.me-0891b2?style=for-the-badge" alt="Portfolio" /></a>
   <a href="mailto:naman.mehta1102@gmail.com"><img src="https://img.shields.io/badge/Email-Let's%20talk-0891b2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://www.linkedin.com/in/naman0"><img src="https://img.shields.io/badge/LinkedIn-Connect-0891b2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/Privinux/privinux"><img src="https://img.shields.io/badge/Privinux-Follow%20the%20build-0891b2?style=for-the-badge&logo=github&logoColor=white" alt="Privinux" /></a>
