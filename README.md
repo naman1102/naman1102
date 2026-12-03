@@ -1,48 +1,111 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Naman Mehta
-===================================================================================================================================
-
-* 🌍  I'm based in India
-* 🖥️  See my portfolio at [My Portfolio](https://namanmehta.me)
-* ✉️  You can contact me at [naman.mehta1102@gmail.com](mailto:naman.mehta1102@gmail.com)
-* 🚀  I'm currently working on [Session-Recording-RDP](https://github.com/naman1102/Session-Recording-RDP)
-* 🧠  I'm learning IAM, PAM, EPM, DevOps, Cloud Computing.
-* 🤝  I'm open to collaborating on MERN, Cyber Security, Data Science, AI-ML
-
-### Skills
-
-
-<p align="left">
-<a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" width="36" height="36" alt="C++" /></a>
-<a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" /></a>
-<a href="https://dart.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/dart-colored.svg" width="36" height="36" alt="Dart" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a>
-<a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" width="36" height="36" alt="Bootstrap" /></a>
-<a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" /></a>
-<a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" height="36" alt="MySQL" /></a>
-<a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" width="36" height="36" alt="PostgreSQL" /></a>
-<a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" width="36" height="36" alt="MongoDB" /></a>
-<a href="https://flutter.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/flutter-colored.svg" width="36" height="36" alt="Flutter" /></a>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e7490,100:1c1917&height=220&section=header&text=Naman%20Mehta&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Security%20%C2%B7%20Identity%20%C2%B7%20Infrastructure&descAlignY=60&descSize=20&descColor=22d3ee" alt="Naman Mehta header" width="100%" />
 </p>
 
+<p align="center">
+  <a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=22D3EE&center=true&vCenter=true&width=760&lines=Penetration+testing+%26+red+team+mindset;Building+Privinux%3A+self-hosted+IAM+%2F+PAM;Identity+is+the+new+perimeter;Secure+infrastructure%2C+secure+AI+workloads;Let%27s+build+something+that+holds" alt="Typing intro" /></a>
+</p>
 
-### Socials
+<p align="center">
+  <a href="https://namanmehta.me"><img src="https://img.shields.io/badge/Portfolio-namanmehta.me-0891b2?style=for-the-badge" alt="Portfolio" /></a>
+  <a href="mailto:naman.mehta1102@gmail.com"><img src="https://img.shields.io/badge/Email-Let's%20talk-0891b2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/naman0"><img src="https://img.shields.io/badge/LinkedIn-Connect-0891b2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/Privinux/privinux"><img src="https://img.shields.io/badge/Privinux-Follow%20the%20build-0891b2?style=for-the-badge&logo=github&logoColor=white" alt="Privinux" /></a>
+</p>
 
-<p align="left"> <a href="http://www.instagram.com/ofo.naman" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" width="32" height="32" /></a> <a href="https://www.linkedin.com/in/naman0" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /></a></p>
+---
 
-### Badges
+## 📖 The story so far
 
-<b>My GitHub Stats</b>
+It started with small things that solved real problems: a Flutter KanBan board for Hacktoberfest, a privacy-first Chrome extension that flags phishing pages without collecting anyone's browsing data, and a Python tool that records live RDP sessions for audit.
 
-<a href="http://www.github.com/naman1102"><img src="https://github-readme-stats.vercel.app/api?username=naman1102&show_icons=true&hide=&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="naman1102's GitHub stats" /></a>
+Every one of those projects came back to the same question: **who is allowed to do what, on which machine, and can we prove it afterwards?**
 
-<a href="http://www.github.com/naman1102"><img src="https://github-readme-streak-stats.herokuapp.com/?user=naman1102&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
+That question is now **[Privinux](https://github.com/Privinux/privinux)**, a self-hosted identity and privileged access platform built in Go and React. It brings together accounts, TOTP MFA, roles, and SSH certificates, with PAM and NSS integration on the roadmap. It's early, it's public about what works and what doesn't, and it's where most of my time goes.
 
-<b>Top Repositories</b>
+I'm drawn to offense because it teaches defense. Penetration testing, red-team thinking, and infrastructure security shape everything I build.
 
-<div width="100%" align="center"><a href="https://github.com/naman1102/KanBan-Hacktober" align="left"><img align="left" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=naman1102&repo=Session-Recording-RDP&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" /></a></div>
-<div width="100%" align="center"><a href="https://github.com/naman1102/KanBan-Hacktober" align="left"><img align="left" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=naman1102&repo=PhishTor-Phishing-link-detection-sytem-&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" /></a></div><br /><br /><br /><br /><br /><br /><br />
+---
 
-### Support Me
+## 🎯 Where I'm focused
 
-<a href="https://www.buymeacoffee.com/namanmehta"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="200" /></a>
+| Area | What it means to me |
+|---|---|
+| 🛡️ **Offensive security** | Penetration testing, attack paths, finding the weak link before someone else does |
+| 🔐 **Identity & access** | IAM, PAM, MFA, SSH certificate authorities, least privilege that actually works |
+| 🏗️ **Infrastructure** | Linux hosts, containers, Kubernetes, hardening, and infrastructure you can rebuild from code |
+| 🤖 **AI & AI infrastructure** | Running and securing AI workloads, and using AI tooling to make security work faster |
+| ⚙️ **SRE & DevOps** | Automation, CI/CD, observability, and systems that stay up and stay secure |
+
+---
+
+## 🔭 What I'm building now
+
+- 🧱 **Privinux**: JSON API, React console, TOTP MFA, SSH CA foundations, and a public roadmap on [GitHub Projects](https://github.com/orgs/Privinux/projects/1)
+- 🧪 End-to-end tests for security flows: login, MFA, and certificate issuance
+- 📚 Writing up what I learn about IAM, PAM, and cloud security as I go
+
+---
+
+## 💼 Work with me
+
+I take on a small number of focused security engagements alongside Privinux. Good fits:
+
+- 🎯 **Penetration testing** of web apps, APIs, and internal networks, with a written report and a debrief your engineers can act on
+- 🔑 **Identity & access reviews**: MFA rollout, privileged access design, SSH access and certificate review
+- 🏗️ **Infrastructure hardening** for Linux hosts and container platforms, with changes you can rebuild from code
+- 🧭 **Privinux implementation and support** for teams that want self-hosted identity without building it from scratch
+
+**Start a conversation:** [book a 20-minute call](https://cal.com/mindco), or email [naman.mehta1102@gmail.com](mailto:naman.mehta1102@gmail.com) with a few lines about your system and what you're trying to protect. I reply to every serious message.
+
+---
+
+## 🛠️ Toolkit
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=go,react,typescript,python,postgres,docker,kubernetes,linux,git,github,bash,cs,flutter&theme=dark" alt="Skills" />
+</p>
+
+---
+
+## 📌 Featured work
+
+- **[Privinux](https://github.com/Privinux/privinux)**: self-hosted IAM and PAM platform (Go, React, PostgreSQL). Public roadmap, security-first design.
+- **[Session-Recording-RDP](https://github.com/naman1102/Session-Recording-RDP)**: unattended, live recording of desktop sessions with xrdp and ffmpeg, stored on a media server for audit.
+- **[PhishTor](https://github.com/naman1102/PhishTor-Phishing-link-detection-sytem-)**: privacy-first Chrome extension that detects phishing pages with a client-side classifier.
+- **[KanBan-Hacktober](https://github.com/naman1102/KanBan-Hacktober)**: Flutter task board, accepted into Hacktoberfest 2022.
+
+---
+
+## 🤝 Let's connect if you…
+
+- do **penetration testing, red teaming, or security research**. I want to learn from you and trade notes.
+- build **identity, PAM, or zero-trust** systems and want a second pair of eyes on design or threat models
+- run **infrastructure, SRE, or DevOps** and want to harden something real
+- build **AI systems** and care about securing them, not just shipping them
+- are **hiring** for security, infrastructure, or platform roles
+- want to **contribute to Privinux**. Pick up an issue on the [project board](https://github.com/orgs/Privinux/projects/1).
+
+---
+
+## 📊 GitHub at a glance
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=naman1102&show_icons=true&hide_border=true&title_color=22d3ee&text_color=ffffff&icon_color=0891b2&bg_color=1c1917" alt="naman1102's GitHub stats" />
+  <img src="https://github-readme-streak-stats.demolab.com/?user=naman1102&hide_border=true&background=1c1917&ring=0891b2&fire=0891b2&currStreakLabel=22d3ee&stroke=ffffff&sideNums=ffffff&sideLabels=ffffff&dates=ffffff" alt="naman1102's GitHub streak" />
+</p>
+
+---
+
+## ☕ Support the work
+
+If Privinux or any of these projects helped you, you can back the work directly:
+
+<p align="center">
+  <a href="https://github.com/sponsors/naman1102"><img src="https://img.shields.io/badge/Sponsor-%E2%9D%A4-db61a2?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor on GitHub" /></a>
+  <a href="https://www.buymeacoffee.com/namanmehta"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="200" alt="Buy me a coffee" /></a>
+</p>
+
+<p align="center">
+  <i>Curious about something here? Say hi. The best conversations start with a question.</i> 👋
+</p>
