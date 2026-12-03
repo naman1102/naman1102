@@ -106,7 +106,7 @@ If Privinux or any of these projects helped you, you can back the work directly:
 
 <p align="center">
   <a href="https://github.com/sponsors/naman1102"><img src="https://img.shields.io/badge/Sponsor-%E2%9D%A4-db61a2?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor on GitHub" /></a>
-  <a href="https://www.buymeacoffee.com/namanmehta"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="200" alt="Buy me a coffee" /></a>
+  <a href="https://www.buymeacoffee.com/namanmehta"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="100" alt="Buy me a coffee" /></a>
 </p>
 
 <p align="center">
