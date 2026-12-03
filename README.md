@@ -91,8 +91,11 @@ I take on a small number of focused security engagements alongside Privinux. Goo
 ## 📊 GitHub at a glance
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=naman1102&show_icons=true&hide_border=true&title_color=22d3ee&text_color=ffffff&icon_color=0891b2&bg_color=1c1917" alt="naman1102's GitHub stats" />
-  <img src="https://github-readme-streak-stats.demolab.com/?user=naman1102&hide_border=true&background=1c1917&ring=0891b2&fire=0891b2&currStreakLabel=22d3ee&stroke=ffffff&sideNums=ffffff&sideLabels=ffffff&dates=ffffff" alt="naman1102's GitHub streak" />
+  <a href="https://github.com/naman1102?tab=followers"><img src="https://img.shields.io/github/followers/naman1102?style=for-the-badge&label=Followers&color=0891b2&labelColor=1c1917" alt="Followers" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/naman1102"><img src="https://streak-stats.demolab.com/?user=naman1102&hide_border=true&background=1c1917&ring=0891b2&fire=0891b2&currStreakLabel=22d3ee&stroke=ffffff&sideNums=ffffff&sideLabels=ffffff&dates=ffffff" alt="naman1102's GitHub streak" /></a>
 </p>
 
 ---
